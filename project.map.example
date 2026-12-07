@@ -1,0 +1,15 @@
+# /etc/telegram-db-backup.map
+# unique-path-substring|friendly-label|optional_forum_thread_id
+#
+# Coolify: the substring is usually the resource folder id under
+#   /data/coolify/backups/databases/root-team-0/<id>/
+# Find ids with:
+#   ls /data/coolify/backups/databases/root-team-0/
+#
+# Forum topics: open topic → link looks like t.me/c/<chat>/<thread>/…
+# The middle number is message_thread_id.
+
+# examples (replace with your ids):
+# abcdef1234567890abcd|myapp|3
+# other-folder-uuid|billing|7
+# /var/backups/postgres|legacy-pg|

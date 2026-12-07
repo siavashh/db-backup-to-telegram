@@ -1,0 +1,25 @@
+# secrets / local config
+.env
+.env.*
+!.env.example
+*.env
+!env.example
+
+# runtime
+sent.tsv
+*.log
+/tmp/
+
+# dumps
+*.dmp
+*.dump
+*.sql
+*.sql.gz
+*.tar.gz
+
+# OS / editor
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
