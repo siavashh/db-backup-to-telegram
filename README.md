@@ -21,7 +21,7 @@ No SaaS, no agents - just `curl` + `pg_dump` / `mysqldump`.
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_USER/db-backup-to-telegram.git
+git clone https://github.com/siavashh/db-backup-to-telegram.git
 cd db-backup-to-telegram
 sudo bash install.sh
 sudo nano /etc/telegram-db-backup.env   # token, chat, DB connection
